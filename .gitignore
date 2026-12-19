@@ -1,0 +1,9 @@
+.DS_Store
+*.o
+*.dylib
+*.so
+*.tar
+*.tar.zst
+*.log
+build/
+dist/
